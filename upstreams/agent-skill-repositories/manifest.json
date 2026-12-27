@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "snapshot_date_utc": "2026-12-16",
-  "purpose": "Pinned source snapshots of eight GitHub repositories related to Agent Skills, plus four catalog-only pinned upstream entries (archive not yet captured) added 2026-12-27.",
+  "purpose": "Pinned source snapshots of eight GitHub repositories related to Agent Skills, plus five catalog-only pinned upstream entries (archive not yet captured) added 2026-12-27.",
   "source_format": "GitHub codeload tar.gz source archives at exact commit SHAs",
   "includes_git_history": false,
   "scripts_executed_during_import": false,
   "totals": {
-    "repositories": 12,
+    "repositories": 13,
     "tracked_tree_entries_including_symlinks": 10539,
     "uncompressed_tracked_bytes": 95488784,
     "archive_bytes": 32760213,
     "archived_repositories": 8,
-    "catalog_only_repositories": 4
+    "catalog_only_repositories": 5
   },
   "repositories": [
     {
@@ -140,7 +140,7 @@
       "archive_bytes": null,
       "skill_md_files_approx": 44,
       "github_license_spdx": null,
-      "summary": "OpenAI's Codex skills catalog. Upstream README marks this repository deprecated in favor of openai/plugins.",
+      "summary": "OpenAI's Codex skills catalog. Upstream README marks this repository deprecated in favor of openai/plugins, which was added to this catalog as priority 13 on 2026-12-27.",
       "license_note": "GitHub reported no repository-wide license and no root LICENSE file was present at the pinned commit; check per-skill terms before reuse.",
       "catalog_added_utc": "2026-12-27"
     },
@@ -188,6 +188,23 @@
       "skill_md_files_approx": 28,
       "github_license_spdx": "Apache-2.0",
       "summary": "Skills for the Hugging Face ecosystem (models, datasets, training and Jobs).",
+      "catalog_added_utc": "2026-12-27"
+    },
+    {
+      "priority": 13,
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "default_branch": "main",
+      "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "status": "catalog_only_archive_not_captured",
+      "archive": null,
+      "archive_sha256": null,
+      "archive_bytes": null,
+      "skill_md_files_approx": 548,
+      "plugin_directories_approx": 65,
+      "github_license_spdx": null,
+      "summary": "OpenAI's official plugins catalog for Codex, successor to the deprecated openai/skills: 65 plugin directories (first-party tooling plus integrations such as Adobe, Atlassian, Canva, Cloudflare, Datadog, Figma, GitHub, Linear, Notion, Sentry, Stripe, Supabase, Vercel and Zoom) holding about 548 SKILL.md files.",
+      "license_note": "GitHub reported no repository-wide license and no root LICENSE file was present at the pinned commit; check per-plugin terms before reuse.",
       "catalog_added_utc": "2026-12-27"
     }
   ]

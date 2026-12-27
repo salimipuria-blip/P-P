@@ -1,6 +1,6 @@
 # Snapshotهای مخزن‌های upstream مهارت و پلاگین
 
-این پوشه snapshot کاملِ فایل‌های Git-tracked هشت مخزن مرتبط را نگه می‌دارد و چهار مخزن رسمی دیگر را به‌صورت کاتالوگی با commit پین‌شده ثبت می‌کند؛ آرشیو tar.gz این چهار مورد هنوز گرفته نشده است. فایل‌های آرشیو با `SHA256SUMS` قابل اعتبارسنجی‌اند و جزئیات هر snapshot در `manifest.json` ثبت شده است.
+این پوشه snapshot کاملِ فایل‌های Git-tracked هشت مخزن مرتبط را نگه می‌دارد و پنج مخزن رسمی دیگر را به‌صورت کاتالوگی با commit پین‌شده ثبت می‌کند؛ آرشیو tar.gz این پنج مورد هنوز گرفته نشده است. فایل‌های آرشیو با `SHA256SUMS` قابل اعتبارسنجی‌اند و جزئیات هر snapshot در `manifest.json` ثبت شده است.
 
 > این‌ها **آرشیو منبع** هستند، نه نصب خودکار در `.claude/skills/` و نه clone کامل Git: تاریخچهٔ `.git` در آرشیوهای GitHub وجود ندارد. هیچ اسکریپتی از این مخزن‌ها هنگام واردکردن اجرا نشده است. برای جلوگیری از برخورد نام مهارت‌ها و اجرای ناخواستهٔ کد، آرشیوها جدا نگه داشته شده‌اند.
 
@@ -17,12 +17,13 @@
 | 7 | [trailofbits/skills](https://github.com/trailofbits/skills) | مهارت‌ها و پلاگین‌های امنیت، ممیزی کد، تست و زنجیرهٔ تأمین | `c8b8821` | CC-BY-SA-4.0 | 1,663 | [tar.gz](archives/trailofbits--skills--c8b8821.tar.gz) |
 | 8 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | پلاگین‌های رسمی Anthropic و الگوی ساختار/manifest پلاگین Claude Code | `2495147` | Apache-2.0 | 976 | [tar.gz](archives/anthropics--claude-plugins-official--2495147.tar.gz) |
 
-| 9 | [openai/skills](https://github.com/openai/skills) | کاتالوگ مهارت‌های Codex از OpenAI؛ README بالادستی مخزن را deprecated و جایگزینش را openai/plugins اعلام می‌کند | `49f948f` | مجوز واحد گزارش نشده | — (حدود ۴۴ فایل SKILL.md) | هنوز گرفته نشده |
+| 9 | [openai/skills](https://github.com/openai/skills) | کاتالوگ مهارت‌های Codex از OpenAI؛ README بالادستی مخزن را deprecated اعلام می‌کند؛ جایگزین رسمی‌اش openai/plugins در ردیف ۱۳ همین کاتالوگ اضافه شده است | `49f948f` | مجوز واحد گزارش نشده | — (حدود ۴۴ فایل SKILL.md) | هنوز گرفته نشده |
 | 10 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | مجموعه رسمی مهارت‌های عامل Vercel؛ استقرار، بهینه‌سازی و رویه‌های React/Next.js | `18e8440` | مجوز واحد گزارش نشده | — (حدود ۹ فایل SKILL.md) | هنوز گرفته نشده |
 | 11 | [cloudflare/skills](https://github.com/cloudflare/skills) | مهارت‌های ساخت روی Cloudflare؛ Workers و سرویس‌های پلتفرم | `632f781` | Apache-2.0 | — (حدود ۲۵ فایل SKILL.md) | هنوز گرفته نشده |
 | 12 | [huggingface/skills](https://github.com/huggingface/skills) | مهارت‌های اکوسیستم Hugging Face؛ مدل، دیتاست، آموزش و Jobs | `a369959` | Apache-2.0 | — (حدود ۲۸ فایل SKILL.md) | هنوز گرفته نشده |
+| 13 | [openai/plugins](https://github.com/openai/plugins) | کاتالوگ رسمی پلاگین‌های OpenAI برای Codex و جایگزین openai/skills قدیمی‌شده؛ ۶۵ پوشه پلاگین از ابزارهای خود OpenAI تا یکپارچه‌سازی‌هایی مثل Adobe و Figma و GitHub و Notion و Stripe و Vercel | `e9ae26d` | مجوز واحد گزارش نشده | — (حدود ۵۴۸ فایل SKILL.md) | هنوز گرفته نشده |
 
-**جمع snapshotهای آرشیودار (۸ مخزن اول):** 10,539 ورودی در درخت Git (از جمله symlinkها)، 95,488,784 بایت محتوای خام و 32,760,213 بایت آرشیو فشرده. چهار ردیف ۹ تا ۱۲ در ۲۷ دسامبر ۲۰۲۶ فقط به‌صورت کاتالوگ و پین commit ثبت شده‌اند؛ آرشیو tar.gz آن‌ها هنوز گرفته نشده و در جمع بالا حساب نشده‌اند، چون فایل باینری با روش push فعلی منتقل نمی‌شود.
+**جمع snapshotهای آرشیودار (۸ مخزن اول):** 10,539 ورودی در درخت Git (از جمله symlinkها)، 95,488,784 بایت محتوای خام و 32,760,213 بایت آرشیو فشرده. پنج ردیف ۹ تا ۱۳ در ۲۷ دسامبر ۲۰۲۶ فقط به‌صورت کاتالوگ و پین commit ثبت شده‌اند (مجموع کاتالوگ: ۱۳ مخزن = ۸ آرشیودار + ۵ کاتالوگی)؛ آرشیو tar.gz آن‌ها هنوز گرفته نشده و در جمع بالا حساب نشده‌اند، چون فایل باینری با روش push فعلی منتقل نمی‌شود.
 
 ## اعتبارسنجی و استخراج
 
