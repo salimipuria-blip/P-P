@@ -1,15 +1,17 @@
 {
   "schema_version": 1,
   "snapshot_date_utc": "2026-12-16",
-  "purpose": "Pinned source snapshots of eight GitHub repositories related to Agent Skills, Claude Code skills, plugins, discovery, and security workflows.",
+  "purpose": "Pinned source snapshots of eight GitHub repositories related to Agent Skills, plus four catalog-only pinned upstream entries (archive not yet captured) added 2026-12-27.",
   "source_format": "GitHub codeload tar.gz source archives at exact commit SHAs",
   "includes_git_history": false,
   "scripts_executed_during_import": false,
   "totals": {
-    "repositories": 8,
+    "repositories": 12,
     "tracked_tree_entries_including_symlinks": 10539,
     "uncompressed_tracked_bytes": 95488784,
-    "archive_bytes": 32760213
+    "archive_bytes": 32760213,
+    "archived_repositories": 8,
+    "catalog_only_repositories": 4
   },
   "repositories": [
     {
@@ -125,6 +127,68 @@
       "uncompressed_tracked_bytes": 20528542,
       "github_license_spdx": "Apache-2.0",
       "summary": "Anthropic's official Claude Code plugins and plugin-structure reference; this is not a complete third-party marketplace."
+    },
+    {
+      "priority": 9,
+      "name": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "default_branch": "main",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "status": "catalog_only_archive_not_captured",
+      "archive": null,
+      "archive_sha256": null,
+      "archive_bytes": null,
+      "skill_md_files_approx": 44,
+      "github_license_spdx": null,
+      "summary": "OpenAI's Codex skills catalog. Upstream README marks this repository deprecated in favor of openai/plugins.",
+      "license_note": "GitHub reported no repository-wide license and no root LICENSE file was present at the pinned commit; check per-skill terms before reuse.",
+      "catalog_added_utc": "2026-12-27"
+    },
+    {
+      "priority": 10,
+      "name": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "default_branch": "main",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "status": "catalog_only_archive_not_captured",
+      "archive": null,
+      "archive_sha256": null,
+      "archive_bytes": null,
+      "skill_md_files_approx": 9,
+      "github_license_spdx": null,
+      "summary": "Vercel's official agent skills collection (deployment, optimization, React/Next.js practices).",
+      "license_note": "No root LICENSE file was present at the pinned commit; check per-skill terms before reuse.",
+      "catalog_added_utc": "2026-12-27"
+    },
+    {
+      "priority": 11,
+      "name": "cloudflare/skills",
+      "url": "https://github.com/cloudflare/skills",
+      "default_branch": "main",
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "status": "catalog_only_archive_not_captured",
+      "archive": null,
+      "archive_sha256": null,
+      "archive_bytes": null,
+      "skill_md_files_approx": 25,
+      "github_license_spdx": "Apache-2.0",
+      "summary": "Skills for building on Cloudflare (Workers and related platform services).",
+      "catalog_added_utc": "2026-12-27"
+    },
+    {
+      "priority": 12,
+      "name": "huggingface/skills",
+      "url": "https://github.com/huggingface/skills",
+      "default_branch": "main",
+      "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+      "status": "catalog_only_archive_not_captured",
+      "archive": null,
+      "archive_sha256": null,
+      "archive_bytes": null,
+      "skill_md_files_approx": 28,
+      "github_license_spdx": "Apache-2.0",
+      "summary": "Skills for the Hugging Face ecosystem (models, datasets, training and Jobs).",
+      "catalog_added_utc": "2026-12-27"
     }
   ]
 }
